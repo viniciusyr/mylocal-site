@@ -1,0 +1,309 @@
+[16-Dec-2025 19:11:09 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:11:09 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(1766): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->migrate_now('')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-admin/admin-ajax.php(192): do_action('wp_ajax_wpvivid...')
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:13:54 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:13:54 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:17:09 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:17:09 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:20:25 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:20:25 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:23:39 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:23:39 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:26:55 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:26:55 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:29:41 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:29:41 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:32:53 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:32:53 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:35:39 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:35:39 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:38:25 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:38:25 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:41:42 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:41:42 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:44:57 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:44:57 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:47:44 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:47:44 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:50:32 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:50:32 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:54:14 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:54:14 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:57:01 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:57:01 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:59:48 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 19:59:48 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:00:04 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:00:04 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:01:05 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:01:05 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:02:06 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:02:06 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:03:05 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:03:05 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:04:09 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:04:09 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:05:09 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:05:09 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(515): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->backup_schedule('wpvivid-e0b54f2...')
+#5 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#6 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(570): WP_Hook->do_action(Array)
+#7 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-cron.php(191): do_action_ref_array('wpvivid_backup_...', Array)
+#8 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:05:09 UTC] PHP Warning:  Undefined array key "bu_error" in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768
+[16-Dec-2025 20:05:09 UTC] PHP Fatal error:  Uncaught TypeError: array_key_exists(): Argument #2 ($array) must be of type array, null given in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php:768
+Stack trace:
+#0 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(341): WPvivid_Backup_2->handle_backup_failed('wpvivid-e0b54f2...')
+#1 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#2 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#3 /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php(915): do_action('wpvivid_handle_...', 'wpvivid-e0b54f2...')
+#4 [internal function]: WPvivid_Backup_2->deal_backup_shutdown_error()
+#5 {main}
+  thrown in /Users/viniciusrodrigues/Local Sites/mylocal-site/app/public/wp-content/plugins/wpvivid-backuprestore/includes/new_backup/class-wpvivid-backup2.php on line 768

@@ -1,0 +1,557 @@
+Log created: 2025-12-16 19:08:31
+Type: backup
+[2025-12-16 19:08:31][notice]Start backing up.
+[2025-12-16 19:08:31][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:3.23 MB memory_get_peak_usage:3.33 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:08:31][notice]Prepare to backup backup_db files.
+[2025-12-16 19:08:31][notice]Start exporting database.
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_links
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_term_relationships
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_commentmeta
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_postmeta
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_term_taxonomy
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_termmeta
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_terms
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_usermeta
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_users
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_comments
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_posts
+[2025-12-16 19:08:31][notice]Preparing to dump table wp_options
+[2025-12-16 19:08:31][notice]Exporting database finished.
+[2025-12-16 19:08:31][notice]Start compressing database
+[2025-12-16 19:08:31][notice]Prepare to zip file. file: mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_db.sql
+[2025-12-16 19:08:31][notice]Adding zip files completed.mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_db.part001.zip, filesize: 245.72 KB
+[2025-12-16 19:08:31][notice]Compressing database completed
+[2025-12-16 19:08:31][notice]Backing up backup_db completed.
+[2025-12-16 19:08:31][notice]Prepare to backup backup_themes files.
+[2025-12-16 19:08:31][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_themes.part001.zip index:394
+[2025-12-16 19:08:32][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_themes.part001.zip success. index:394 file size:12.58 MB
+[2025-12-16 19:08:32][notice]Backing up backup_themes completed.
+[2025-12-16 19:08:32][notice]Prepare to backup backup_plugin files.
+[2025-12-16 19:08:32][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_plugin.part001.zip index:1
+[2025-12-16 19:08:32][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_plugin.part001.zip success. index:1 file size:160.00 B
+[2025-12-16 19:08:32][notice]Backing up backup_plugin completed.
+[2025-12-16 19:08:32][notice]Prepare to backup backup_uploads files.
+[2025-12-16 19:08:32][notice]Backing up backup_uploads completed.
+[2025-12-16 19:08:32][notice]Prepare to backup backup_content files.
+[2025-12-16 19:08:32][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_content.part001.zip index:1
+[2025-12-16 19:08:32][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_content.part001.zip success. index:1 file size:144.00 B
+[2025-12-16 19:08:32][notice]Backing up backup_content completed.
+[2025-12-16 19:08:32][notice]Prepare to backup backup_core files.
+[2025-12-16 19:08:32][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_core.part001.zip index:2916
+[2025-12-16 19:08:34][notice]Compressing zip file:mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_core.part001.zip success. index:2916 file size:14.58 MB
+[2025-12-16 19:08:34][notice]Backing up backup_core completed.
+[2025-12-16 19:08:34][notice]Prepare to backup backup_merge files.
+[2025-12-16 19:08:34][notice]Prepare to zip file. file: mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_db.zip
+[2025-12-16 19:08:34][notice]Adding zip files completed.mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.part001.zip, filesize: 246.33 KB
+[2025-12-16 19:08:34][notice]Prepare to zip file. file: mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_themes.zip
+[2025-12-16 19:08:34][notice]Adding zip files completed.mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.part001.zip, filesize: 12.77 MB
+[2025-12-16 19:08:34][notice]Prepare to zip file. file: mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_plugin.zip
+[2025-12-16 19:08:34][notice]Adding zip files completed.mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.part001.zip, filesize: 12.77 MB
+[2025-12-16 19:08:34][notice]Prepare to zip file. file: mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_content.zip
+[2025-12-16 19:08:34][notice]Adding zip files completed.mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.part001.zip, filesize: 12.77 MB
+[2025-12-16 19:08:34][notice]Prepare to zip file. file: mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_core.zip
+[2025-12-16 19:08:34][notice]Adding zip files completed.mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.part001.zip, filesize: 26.92 MB
+[2025-12-16 19:08:34][notice]Backing up backup_merge completed.
+[2025-12-16 19:08:34][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:08:34][notice]Connect site 
+[2025-12-16 19:08:36][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:08:37][notice]{"result":"success","file_status":{"status":"start"}}
+[2025-12-16 19:08:37][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:09:07][notice]finished send chunk
+[2025-12-16 19:09:07][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:09:07][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:09:37][notice]finished send chunk
+[2025-12-16 19:09:37][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:09:37][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:10:07][notice]finished send chunk
+[2025-12-16 19:10:07][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:10:08][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:10:38][notice]finished send chunk
+[2025-12-16 19:10:38][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:10:38][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:11:08][notice]finished send chunk
+[2025-12-16 19:11:08][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:11:09][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:11:09][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:11:09][error]Task timed out.
+[2025-12-16 19:11:20][notice]Start backing up.
+[2025-12-16 19:11:20][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:11:20][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:11:20][notice]Connect site 
+[2025-12-16 19:11:21][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:11:23][notice]{"result":"success","file_status":{"status":"start"}}
+[2025-12-16 19:11:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:11:53][notice]finished send chunk
+[2025-12-16 19:11:53][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:11:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:12:23][notice]finished send chunk
+[2025-12-16 19:12:23][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:12:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:12:53][notice]finished send chunk
+[2025-12-16 19:12:53][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:12:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:13:23][notice]finished send chunk
+[2025-12-16 19:13:23][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:13:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:13:53][notice]finished send chunk
+[2025-12-16 19:13:53][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:13:54][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:13:54][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:13:54][error]Task timed out.
+[2025-12-16 19:14:05][notice]Start backing up.
+[2025-12-16 19:14:05][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:14:05][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:14:05][notice]Connect site 
+[2025-12-16 19:14:06][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:14:08][notice]{"result":"success","file_status":{"status":"start"}}
+[2025-12-16 19:14:08][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:14:38][notice]finished send chunk
+[2025-12-16 19:14:38][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:14:38][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:15:08][notice]finished send chunk
+[2025-12-16 19:15:08][warning]upload file error offset:0 B error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:15:08][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 0
+[2025-12-16 19:15:37][notice]finished send chunk
+[2025-12-16 19:15:37][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 2.00 MB speed:23.05kb/s
+[2025-12-16 19:15:37][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:16:07][notice]finished send chunk
+[2025-12-16 19:16:07][warning]upload file error offset:2 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:16:07][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:16:37][notice]finished send chunk
+[2025-12-16 19:16:37][warning]upload file error offset:2 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:16:37][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:17:07][notice]finished send chunk
+[2025-12-16 19:17:07][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:17:09][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:17:09][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:17:09][error]Task timed out.
+[2025-12-16 19:17:21][notice]Start backing up.
+[2025-12-16 19:17:21][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:17:21][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:17:21][notice]Connect site 
+[2025-12-16 19:17:22][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:17:24][notice]{"result":"success","file_status":{"status":"continue","offset":2097152}}
+[2025-12-16 19:17:24][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:17:54][notice]finished send chunk
+[2025-12-16 19:17:54][warning]upload file error offset:2 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:17:54][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:18:24][notice]finished send chunk
+[2025-12-16 19:18:24][warning]upload file error offset:2 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:18:24][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:18:54][notice]finished send chunk
+[2025-12-16 19:18:54][warning]upload file error offset:2 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:18:54][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:19:24][notice]finished send chunk
+[2025-12-16 19:19:24][warning]upload file error offset:2 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:19:24][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 2097152
+[2025-12-16 19:19:53][notice]finished send chunk
+[2025-12-16 19:19:53][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 4.00 MB speed:27.78kb/s
+[2025-12-16 19:19:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 4194304
+[2025-12-16 19:20:23][notice]finished send chunk
+[2025-12-16 19:20:23][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:20:25][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:20:25][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:20:25][error]Task timed out.
+[2025-12-16 19:20:36][notice]Start backing up.
+[2025-12-16 19:20:36][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:20:36][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:20:36][notice]Connect site 
+[2025-12-16 19:20:38][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:20:39][notice]{"result":"success","file_status":{"status":"continue","offset":4194304}}
+[2025-12-16 19:20:39][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 4194304
+[2025-12-16 19:21:08][notice]finished send chunk
+[2025-12-16 19:21:08][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 6.00 MB speed:209.72kb/s
+[2025-12-16 19:21:08][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:21:38][notice]finished send chunk
+[2025-12-16 19:21:38][warning]upload file error offset:6 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:21:38][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:22:08][notice]finished send chunk
+[2025-12-16 19:22:08][warning]upload file error offset:6 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:22:08][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:22:38][notice]finished send chunk
+[2025-12-16 19:22:38][warning]upload file error offset:6 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:22:38][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:23:08][notice]finished send chunk
+[2025-12-16 19:23:08][warning]upload file error offset:6 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:23:08][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:23:38][notice]finished send chunk
+[2025-12-16 19:23:38][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:23:39][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:23:39][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:23:39][error]Task timed out.
+[2025-12-16 19:23:50][notice]Start backing up.
+[2025-12-16 19:23:50][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:23:50][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:23:50][notice]Connect site 
+[2025-12-16 19:23:52][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:23:53][notice]{"result":"success","file_status":{"status":"continue","offset":6291456}}
+[2025-12-16 19:23:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:24:23][notice]finished send chunk
+[2025-12-16 19:24:23][warning]upload file error offset:6 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:24:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 6291456
+[2025-12-16 19:24:53][notice]finished send chunk
+[2025-12-16 19:24:53][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 8.00 MB speed:137.52kb/s
+[2025-12-16 19:24:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:25:23][notice]finished send chunk
+[2025-12-16 19:25:23][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:25:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:25:53][notice]finished send chunk
+[2025-12-16 19:25:53][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:25:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:26:23][notice]finished send chunk
+[2025-12-16 19:26:23][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:26:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:26:53][notice]finished send chunk
+[2025-12-16 19:26:53][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:26:55][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:26:55][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:26:55][error]Task timed out.
+[2025-12-16 19:27:06][notice]Start backing up.
+[2025-12-16 19:27:06][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:27:06][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:27:06][notice]Connect site 
+[2025-12-16 19:27:08][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:27:09][notice]{"result":"success","file_status":{"status":"continue","offset":8388608}}
+[2025-12-16 19:27:10][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:27:40][notice]finished send chunk
+[2025-12-16 19:27:40][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:27:40][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:28:10][notice]finished send chunk
+[2025-12-16 19:28:10][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:28:10][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:28:40][notice]finished send chunk
+[2025-12-16 19:28:40][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:28:40][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:29:10][notice]finished send chunk
+[2025-12-16 19:29:10][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:29:10][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:29:40][notice]finished send chunk
+[2025-12-16 19:29:40][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:29:41][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:29:41][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:29:41][error]Task timed out.
+[2025-12-16 19:29:51][notice]Start backing up.
+[2025-12-16 19:29:51][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:29:51][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:29:51][notice]Connect site 
+[2025-12-16 19:29:53][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:29:54][notice]{"result":"success","file_status":{"status":"continue","offset":8388608}}
+[2025-12-16 19:29:54][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:30:24][notice]finished send chunk
+[2025-12-16 19:30:24][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:30:24][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:30:54][notice]finished send chunk
+[2025-12-16 19:30:54][warning]upload file error offset:8 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:30:54][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 8388608
+[2025-12-16 19:31:21][notice]finished send chunk
+[2025-12-16 19:31:21][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 10.00 MB speed:119.16kb/s
+[2025-12-16 19:31:21][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:31:51][notice]finished send chunk
+[2025-12-16 19:31:51][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:31:51][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:32:21][notice]finished send chunk
+[2025-12-16 19:32:21][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30000 milliseconds with 0 bytes received
+[2025-12-16 19:32:21][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:32:51][notice]finished send chunk
+[2025-12-16 19:32:51][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:32:53][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:32:53][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:32:53][error]Task timed out.
+[2025-12-16 19:33:04][notice]Start backing up.
+[2025-12-16 19:33:04][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:33:04][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:33:04][notice]Connect site 
+[2025-12-16 19:33:05][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:33:07][notice]{"result":"success","file_status":{"status":"continue","offset":10485760}}
+[2025-12-16 19:33:07][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:33:37][notice]finished send chunk
+[2025-12-16 19:33:37][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:33:37][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:34:07][notice]finished send chunk
+[2025-12-16 19:34:07][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:34:07][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:34:37][notice]finished send chunk
+[2025-12-16 19:34:37][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:34:37][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:35:07][notice]finished send chunk
+[2025-12-16 19:35:07][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:35:07][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:35:37][notice]finished send chunk
+[2025-12-16 19:35:37][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:35:39][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:35:39][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:35:39][error]Task timed out.
+[2025-12-16 19:35:50][notice]Start backing up.
+[2025-12-16 19:35:50][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:35:50][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:35:50][notice]Connect site 
+[2025-12-16 19:35:52][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:35:53][notice]{"result":"success","file_status":{"status":"continue","offset":10485760}}
+[2025-12-16 19:35:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:36:23][notice]finished send chunk
+[2025-12-16 19:36:23][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:36:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:36:53][notice]finished send chunk
+[2025-12-16 19:36:53][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:36:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:37:23][notice]finished send chunk
+[2025-12-16 19:37:23][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:37:23][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:37:53][notice]finished send chunk
+[2025-12-16 19:37:53][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:37:53][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:38:23][notice]finished send chunk
+[2025-12-16 19:38:23][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:38:25][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:38:25][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:38:25][error]Task timed out.
+[2025-12-16 19:38:38][notice]Start backing up.
+[2025-12-16 19:38:38][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:38:38][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:38:38][notice]Connect site 
+[2025-12-16 19:38:40][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:38:41][notice]{"result":"success","file_status":{"status":"continue","offset":10485760}}
+[2025-12-16 19:38:41][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:39:11][notice]finished send chunk
+[2025-12-16 19:39:11][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:39:11][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:39:41][notice]finished send chunk
+[2025-12-16 19:39:41][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:39:41][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:40:11][notice]finished send chunk
+[2025-12-16 19:40:11][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:40:11][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:40:41][notice]finished send chunk
+[2025-12-16 19:40:41][warning]upload file error offset:10 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:40:41][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 10485760
+[2025-12-16 19:41:10][notice]finished send chunk
+[2025-12-16 19:41:10][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 12.00 MB speed:83.89kb/s
+[2025-12-16 19:41:11][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 12582912
+[2025-12-16 19:41:41][notice]finished send chunk
+[2025-12-16 19:41:41][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:41:42][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:41:42][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:41:42][error]Task timed out.
+[2025-12-16 19:41:53][notice]Start backing up.
+[2025-12-16 19:41:53][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:41:53][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:41:53][notice]Connect site 
+[2025-12-16 19:41:55][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:41:56][notice]{"result":"success","file_status":{"status":"continue","offset":12582912}}
+[2025-12-16 19:41:56][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 12582912
+[2025-12-16 19:42:26][notice]finished send chunk
+[2025-12-16 19:42:26][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 14.00 MB speed:473.55kb/s
+[2025-12-16 19:42:26][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 14680064
+[2025-12-16 19:42:56][notice]finished send chunk
+[2025-12-16 19:42:56][warning]upload file error offset:14 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:42:56][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 14680064
+[2025-12-16 19:43:26][notice]finished send chunk
+[2025-12-16 19:43:26][warning]upload file error offset:14 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:43:26][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 14680064
+[2025-12-16 19:43:56][notice]finished send chunk
+[2025-12-16 19:43:56][warning]upload file error offset:14 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:43:56][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 14680064
+[2025-12-16 19:44:26][notice]finished send chunk
+[2025-12-16 19:44:26][warning]upload file error offset:14 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:44:26][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 14680064
+[2025-12-16 19:44:56][notice]finished send chunk
+[2025-12-16 19:44:56][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:44:57][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:44:57][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:44:57][error]Task timed out.
+[2025-12-16 19:45:10][notice]Start backing up.
+[2025-12-16 19:45:10][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:45:10][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:45:10][notice]Connect site 
+[2025-12-16 19:45:11][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:45:12][notice]{"result":"success","file_status":{"status":"continue","offset":16777216}}
+[2025-12-16 19:45:12][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 16777216
+[2025-12-16 19:45:42][notice]finished send chunk
+[2025-12-16 19:45:42][warning]upload file error offset:16 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:45:42][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 16777216
+[2025-12-16 19:46:12][notice]finished send chunk
+[2025-12-16 19:46:12][warning]upload file error offset:16 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:46:12][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 16777216
+[2025-12-16 19:46:42][notice]finished send chunk
+[2025-12-16 19:46:42][warning]upload file error offset:16 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:46:43][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 16777216
+[2025-12-16 19:47:13][notice]finished send chunk
+[2025-12-16 19:47:13][warning]upload file error offset:16 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:47:13][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 16777216
+[2025-12-16 19:47:43][notice]finished send chunk
+[2025-12-16 19:47:43][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:47:44][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:47:44][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:47:44][error]Task timed out.
+[2025-12-16 19:47:57][notice]Start backing up.
+[2025-12-16 19:47:57][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:47:57][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:47:57][notice]Connect site 
+[2025-12-16 19:47:59][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:48:00][notice]{"result":"success","file_status":{"status":"continue","offset":18874368}}
+[2025-12-16 19:48:00][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:48:30][notice]finished send chunk
+[2025-12-16 19:48:30][warning]upload file error offset:18 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:48:30][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:49:00][notice]finished send chunk
+[2025-12-16 19:49:00][warning]upload file error offset:18 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:49:00][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:49:30][notice]finished send chunk
+[2025-12-16 19:49:30][warning]upload file error offset:18 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:49:30][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:50:01][notice]finished send chunk
+[2025-12-16 19:50:01][warning]upload file error offset:18 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:50:01][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:50:31][notice]finished send chunk
+[2025-12-16 19:50:31][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:50:32][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:50:32][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:50:32][error]Task timed out.
+[2025-12-16 19:50:43][notice]Start backing up.
+[2025-12-16 19:50:43][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:50:43][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:50:43][notice]Connect site 
+[2025-12-16 19:50:45][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:50:46][notice]{"result":"success","file_status":{"status":"continue","offset":18874368}}
+[2025-12-16 19:50:46][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:51:16][notice]finished send chunk
+[2025-12-16 19:51:16][warning]upload file error offset:18 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:51:16][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:51:46][notice]finished send chunk
+[2025-12-16 19:51:46][warning]upload file error offset:18 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:51:46][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 18874368
+[2025-12-16 19:52:14][notice]finished send chunk
+[2025-12-16 19:52:14][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 20.00 MB speed:235.64kb/s
+[2025-12-16 19:52:14][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 20971520
+[2025-12-16 19:52:42][notice]finished send chunk
+[2025-12-16 19:52:42][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 22.00 MB speed:74.9kb/s
+[2025-12-16 19:52:42][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:53:12][notice]finished send chunk
+[2025-12-16 19:53:12][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:53:12][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:53:42][notice]finished send chunk
+[2025-12-16 19:53:42][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:53:42][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:54:12][notice]finished send chunk
+[2025-12-16 19:54:12][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:54:14][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:54:14][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:54:14][error]Task timed out.
+[2025-12-16 19:54:26][notice]Start backing up.
+[2025-12-16 19:54:26][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.04 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:54:26][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:54:26][notice]Connect site 
+[2025-12-16 19:54:28][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:54:29][notice]{"result":"success","file_status":{"status":"continue","offset":23068672}}
+[2025-12-16 19:54:30][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:55:00][notice]finished send chunk
+[2025-12-16 19:55:00][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:55:00][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:55:30][notice]finished send chunk
+[2025-12-16 19:55:30][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:55:30][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:56:00][notice]finished send chunk
+[2025-12-16 19:56:00][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30004 milliseconds with 0 bytes received
+[2025-12-16 19:56:00][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:56:30][notice]finished send chunk
+[2025-12-16 19:56:30][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received
+[2025-12-16 19:56:30][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:57:00][notice]finished send chunk
+[2025-12-16 19:57:00][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:57:01][notice]Finish upload to send_to_site error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:57:01][error]Uploading the file ends with an error cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:57:01][error]Task timed out.
+[2025-12-16 19:57:11][notice]Start backing up.
+[2025-12-16 19:57:11][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 19:57:11][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 19:57:11][notice]Connect site 
+[2025-12-16 19:57:12][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 19:57:14][notice]{"result":"success","file_status":{"status":"continue","offset":23068672}}
+[2025-12-16 19:57:14][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:57:44][notice]finished send chunk
+[2025-12-16 19:57:44][warning]upload file error offset:22 MB error:cURL error 28: Operation timed out after 30001 milliseconds with 0 bytes received
+[2025-12-16 19:57:44][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 23068672
+[2025-12-16 19:58:14][notice]finished send chunk
+[2025-12-16 19:58:14][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 24.00 MB speed:405.9kb/s
+[2025-12-16 19:58:14][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 25165824
+[2025-12-16 19:58:43][notice]finished send chunk
+[2025-12-16 19:58:43][notice]Uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip Total size: 26.93 MB Uploaded: 26.00 MB speed:72.32kb/s
+[2025-12-16 19:58:43][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 27262976
+[2025-12-16 19:58:58][notice]finished send chunk
+[2025-12-16 19:58:58][notice]File md5 is not matched.
+[2025-12-16 19:58:58][warning]upload file error offset:26 MB error:File md5 is not matched.
+[2025-12-16 19:58:58][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 27262976
+[2025-12-16 19:59:17][notice]finished send chunk
+[2025-12-16 19:59:17][notice]File md5 is not matched.
+[2025-12-16 19:59:17][warning]upload file error offset:26 MB error:File md5 is not matched.
+[2025-12-16 19:59:17][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 27262976
+[2025-12-16 19:59:31][notice]finished send chunk
+[2025-12-16 19:59:31][notice]File md5 is not matched.
+[2025-12-16 19:59:31][warning]upload file error offset:26 MB error:File md5 is not matched.
+[2025-12-16 19:59:31][notice]send chunk mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip offset 27262976
+[2025-12-16 19:59:47][notice]finished send chunk
+[2025-12-16 19:59:47][notice]File md5 is not matched.
+[2025-12-16 19:59:47][notice]Failed upload backup, clear backup cache.
+[2025-12-16 19:59:48][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 19:59:48][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 19:59:48][error]Task timed out.
+[2025-12-16 20:00:00][notice]Start backing up.
+[2025-12-16 20:00:00][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 20:00:00][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 20:00:00][notice]Connect site 
+[2025-12-16 20:00:01][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 20:00:03][notice]{"result":"failed","error":"File md5 is not matched."}
+[2025-12-16 20:00:03][notice]Failed upload backup, clear backup cache.
+[2025-12-16 20:00:04][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 20:00:04][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 20:00:04][error]Task timed out.
+[2025-12-16 20:01:00][notice]Start backing up.
+[2025-12-16 20:01:00][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 20:01:00][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 20:01:00][notice]Connect site 
+[2025-12-16 20:01:02][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 20:01:03][notice]{"result":"failed","error":"File md5 is not matched."}
+[2025-12-16 20:01:03][notice]Failed upload backup, clear backup cache.
+[2025-12-16 20:01:05][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 20:01:05][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 20:01:05][error]Task timed out.
+[2025-12-16 20:02:00][notice]Start backing up.
+[2025-12-16 20:02:00][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 20:02:00][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 20:02:00][notice]Connect site 
+[2025-12-16 20:02:02][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 20:02:04][notice]{"result":"failed","error":"File md5 is not matched."}
+[2025-12-16 20:02:04][notice]Failed upload backup, clear backup cache.
+[2025-12-16 20:02:06][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 20:02:06][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 20:02:06][error]Task timed out.
+[2025-12-16 20:03:00][notice]Start backing up.
+[2025-12-16 20:03:00][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 20:03:00][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 20:03:00][notice]Connect site 
+[2025-12-16 20:03:02][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 20:03:04][notice]{"result":"failed","error":"File md5 is not matched."}
+[2025-12-16 20:03:04][notice]Failed upload backup, clear backup cache.
+[2025-12-16 20:03:05][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 20:03:05][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 20:03:05][error]Task timed out.
+[2025-12-16 20:04:04][notice]Start backing up.
+[2025-12-16 20:04:04][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 20:04:04][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 20:04:04][notice]Connect site 
+[2025-12-16 20:04:06][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 20:04:07][notice]{"result":"failed","error":"File md5 is not matched."}
+[2025-12-16 20:04:07][notice]Failed upload backup, clear backup cache.
+[2025-12-16 20:04:09][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 20:04:09][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 20:04:09][error]Task timed out.
+[2025-12-16 20:05:04][notice]Start backing up.
+[2025-12-16 20:05:04][notice]server info fcgi:Off max execution time: 300 wp version:6.9 php version:8.2.27 db version:8.0.35 php ini:safe_mode: memory_limit:512M memory_get_usage:2.89 MB memory_get_peak_usage:3.03 MB extensions:PDO enabled curl enabled zlib enabled   is_multisite:0
+[2025-12-16 20:05:04][notice]files: ["\/Users\/viniciusrodrigues\/Local Sites\/mylocal-site\/app\/public\/wp-content\/wpvividbackups\/mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip"]
+[2025-12-16 20:05:04][notice]Connect site 
+[2025-12-16 20:05:06][notice]Start uploading mylocal-site.local_wpvivid-e0b54f2465c21_2025-12-16-19-08_backup_all.zip
+[2025-12-16 20:05:07][notice]{"result":"failed","error":"File md5 is not matched."}
+[2025-12-16 20:05:07][notice]Failed upload backup, clear backup cache.
+[2025-12-16 20:05:09][notice]Finish upload to send_to_site error:File md5 is not matched.
+[2025-12-16 20:05:09][error]Uploading the file ends with an error File md5 is not matched.
+[2025-12-16 20:05:09][error]Backup the file ends with an error Too many resumption attempts.
